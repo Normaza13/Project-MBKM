@@ -13,8 +13,3 @@
 | `02_Aplikasi_Web_Dashboard_Monitoring_Pelanggan/` | `server.py`, `test_tracker.py`, `package.json`, `vite.config.js`, `index.html`, `deploy/zahir_web.service`, `public/`, `src/` (`App.jsx`, `components/`, `services/api.js`, `services/dataScience.js`) | Deployment Aplikasi (`SD221235`), Analisis Segmentasi Pelanggan (`SD221210`), Data Storytelling (`SD221236`), Proyek Basis Data |
 | `03_Alur_Ekstraksi_Faktur_Penjualan/` | `pipeline_ekstraksi_faktur_mbkm.ipynb`, `build_and_run_notebook.py` | Kecerdasan Bisnis (`SD221209`), Proyek Basis Data |
 
-## Catatan Keamanan dan Privasi Data
-
-Untuk menjaga kerahasiaan informasi bisnis mitra dan privasi pelanggan:
-1. Berkas lingkungan (`.env`), kredensial autentikasi, sesi WhatsApp, basis data pelanggan aktual (`clients.json`, `tickets.json`, `users.json`), serta arsip PDF/gambar faktur penjualan asli **tidak disertakan** dalam lampiran ini.
-2. Nomor telepon pengujian, ID sesi WhatsApp, serta contoh data awal pada salinan kode lampiran telah **disamarkan** menggunakan nilai sintetis tanpa mengubah logika dan struktur program.
