@@ -1,0 +1,13 @@
+name: zahir_cs
+version: 1.1.0
+description: "Pusat Layanan Customer Service & Monitoring Lisensi PT Zahir Internasional (Pengecekan Klien, SOP Customer Care, Pengiriman Kredensial UltraViewer ke Dashboard, dan Pengecekan Waktu Real-Time)."
+author: Indra Maulana
+kind: standalone
+provides_tools:
+  - cek_waktu_dan_tanggal_hari_ini
+  - cari_data_klien_zahir
+  - input_kredensial_ultraviewer
+  - tautkan_nomor_telepon_klien
+  - hapus_nomor_telepon_klien
+  - cari_panduan_dan_solusi_zahir
+  - cari_brosur_dan_katalog_zahir

@@ -1,0 +1,14 @@
+[Unit]
+Description=Zahir Prototype Web Portal
+After=network.target
+
+[Service]
+Type=simple
+User=server
+WorkingDirectory=/home/server/website_prototipe_zahir
+ExecStart=/usr/bin/python3 /home/server/website_prototipe_zahir/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

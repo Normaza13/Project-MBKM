@@ -1,0 +1,4 @@
+name: zahir_slash_guard
+description: "Membatasi dan menyesuaikan slash command WhatsApp untuk layanan Customer Service Zahir."
+events:
+  - "command:*"
