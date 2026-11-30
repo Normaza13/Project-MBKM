@@ -9,5 +9,3 @@ Aplikasi satu halaman (*Single-Page Application*) berbasis **React + Vite** yang
 - `deploy/zahir_web.service` — Unit definisi layanan latar belakang `systemd` Linux.
 - `package.json`, `vite.config.js`, `index.html`, `build.sh`, `public/` — Konfigurasi kompilasi Vite dan aset antarmuka.
 - `src/` — Kode sumber antarmuka React (`App.jsx`, `main.jsx`, `styles/design-tokens.css`, `services/api.js`, `services/dataScience.js`, serta seluruh komponen di `src/components/`).
-
-> Catatan: Berkas basis data aktual (`clients.json`, `tickets.json`, `users.json`), kredensial bootstrap, dan nomor kontak pelanggan tidak disertakan; data contoh awal pada salinan kode telah disamarkan.
